@@ -1,0 +1,6 @@
+@final_dart_HostAddress = http://localhost:5207
+
+GET {{final_dart_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
